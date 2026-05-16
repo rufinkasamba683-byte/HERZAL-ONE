@@ -1,0 +1,10 @@
+{
+  "name": "HERZAL ONE",
+  "description": "African AI-powered multi-service super app ecosystem combining food delivery, grocery, transport, marketplace, payments, and AI voice ordering.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
